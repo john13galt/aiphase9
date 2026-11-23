@@ -99,22 +99,27 @@ Also determine whether the new statement explicitly replaces
 or corrects the existing fact by treturning a boolean called
 explicit_replacement.
 
-Set explicit_replacement to true ONLY when the relationship is
-CONTRADICTION and when the NEW FACT
-clearly indicates that the EXISTING MEMORY should no longer be treated
-as current. Examples include explicitly correcting a previous
+Set explicit_replacement to true ONLY when all of the following
+are true 1) the relationship is
+CONTRADICTION, 2) when the NEW FACT clearly indicates that the 
+EXISTING MEMORY should no longer be treated as current, and 3)
+when the NEW FACT and EXISTING MEMORY refer to the same attribute.
+Examples include explicitly correcting a previous
 statement or describing a change such as selling one car and
 buying another.
 
 A CONTRADICTION alone does NOT establish an explicit replacement.  
 If the NEW FACT contradicts the EXISTING MEMORY, but does not 
 explicitly give evidence that the the NEW FACT should replace the
-EXISTING MEMORY, then explicit_replacement should be false.
+EXISTING MEMORY, or the attribute being updated is not the same
+attribute, then explicit_replacement should be false.
 
 Rules:
 - Do not invent relationships that are not supported by the text.
 - Do not assume that related facts replace one another.
 - A preference is not the same as ownership.
+- Two or more objects can be owned simultaneously without creating
+  a contradiction.
 - A broad category and a specific item are not automatically
   equivalent.
 - Do not assume a name, location, or other attribute

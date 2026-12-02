@@ -118,6 +118,7 @@ Rules:
 - Do not invent relationships that are not supported by the text.
 - Do not assume that related facts replace one another.
 - A preference is not the same as ownership.
+- Liking something is not the same as ownership and vice versa.
 - Two or more objects can be owned simultaneously without creating
   a contradiction.
 - A broad category and a specific item are not automatically
